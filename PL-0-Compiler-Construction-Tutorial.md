@@ -1,6 +1,3 @@
-
-# PL/0 Compiler Construction Tutorial
-
 Welcome to the PL/0 compiler construction project! This tutorial will walk you through building a compiler for PL/0, a simplified programming language designed for educational purposes. The project demonstrates fundamental compiler construction concepts while remaining manageable in scope.
 
 ## What is PL/0?
