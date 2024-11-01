@@ -4,7 +4,7 @@ Welcome to the PL/0 compiler construction project! This tutorial will walk you t
 
 ## What is PL/0?
 
-PL/0 is a simplified version of the PL/I programming language, created by Niklaus Wirth for teaching compiler construction. It includes basic programming constructs like:
+PL/0 is a simplified version of the Pascal programming language, created by Niklaus Wirth for teaching compiler construction. It includes basic programming constructs like:
 - Constants and variables
 - Procedures
 - Basic arithmetic operations
