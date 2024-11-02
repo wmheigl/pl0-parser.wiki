@@ -141,15 +141,15 @@ The project includes comprehensive tests using Google Test:
 - AST tests (test-ast.cpp)
 - Semantic analysis tests (test-analysis.cpp)
 
-To run the tests:
+To run the tests, first build the executable:
 ```bash
-mkdir build
-cd build
+mkdir build && cd build
 cmake ..
 make
-./tests/run_tests
 ```
-or simply ```make test``` in the build directory.
+Now, you have two options:
+- ```make test``` (uses CTest that ships with CMake)
+- ```./tests/run_test``` (uses GTest directly)
 
 To run a failed test
 ```ctest -R --output-on-failure [failedTestLabel]``` in the build directory.
