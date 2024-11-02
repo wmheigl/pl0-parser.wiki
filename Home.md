@@ -147,19 +147,21 @@ mkdir build && cd build
 cmake ..
 make
 ```
-Now, you have two options, [CTest](https://cmake.org/cmake/help/book/mastering-cmake/chapter/Testing%20With%20CMake%20and%20CTest.html) is a test runner that comes with CMake, and [GTest](https://google.github.io/googletest/):
+Now, you have two options, [CTest](https://cmake.org/cmake/help/book/mastering-cmake/chapter/Testing%20With%20CMake%20and%20CTest.html), which comes with CMake, and [GTest](https://google.github.io/googletest/):
 - ```make test``` (uses CTest)
 - ```./tests/run_test``` (uses GTest:)
 
-Both have a number of command line options that can be listed with ```ctest --help``` and ```./tests/run_test --help```.
+Both have a number of command line options that can be listed with the ```--help``` flag.
 
-To run an individual test:
+Individual tests can be run be specifying the test class and test name like so:
 - ```ctest -R --output-on-failure SemanticAnalysisTest.ComplexProgram```
 - ```./tests/run_test --gtest_filter=SemanticAnalysisTest.ComplexProgram```
 
 To rerun failed tests: ```ctest --rerun-failed --output-on-failure```
 
-
+Both work together: GTest provides the detailed testing framework for C++ code, while CTest provides the higher-level test management and execution environment. Think of it this way:
+- GTest is like writing the individual exam questions and grading criteria
+- CTest is like the exam administrator who hands out the tests, manages time, collects results, and produces the final report
 
 ## Building the Project
 
