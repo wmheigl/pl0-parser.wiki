@@ -147,14 +147,19 @@ mkdir build && cd build
 cmake ..
 make
 ```
-Now, you have two options:
-- ```make test``` (uses CTest that ships with CMake)
-- ```./tests/run_test``` (uses GTest directly)
+Now, you have two options, [CTest](https://cmake.org/cmake/help/book/mastering-cmake/chapter/Testing%20With%20CMake%20and%20CTest.html) is a test runner that comes with CMake, and [GTest](https://google.github.io/googletest/):
+- ```make test``` (uses CTest)
+- ```./tests/run_test``` (uses GTest:)
 
-To run a failed test
-```ctest -R --output-on-failure [failedTestLabel]``` in the build directory.
+Both have a number of command line options that can be listed with ```ctest --help``` and ```./tests/run_test --help```.
 
-[CTest](https://cmake.org/cmake/help/book/mastering-cmake/chapter/Testing%20With%20CMake%20and%20CTest.html) is a test runner that comes with CMake.
+To run an individual test:
+- ```ctest -R --output-on-failure SemanticAnalysisTest.ComplexProgram```
+- ```./tests/run_test --gtest_filter=SemanticAnalysisTest.ComplexProgram```
+
+To rerun failed tests: ```ctest --rerun-failed --output-on-failure```
+
+
 
 ## Building the Project
 
