@@ -42,7 +42,7 @@ Example token definitions:
 "CONST"                 { return TOK_CONST; }
 "VAR"                   { return TOK_VAR; }
 [0-9]+                  { yylval.value = atoi(yytext); return TOK_NUM; }
-[a-zA-Z][a-zA-Z0-9]*   { yylval.name = strdup(yytext); return TOK_IDENT; }
+[a-zA-Z][a-zA-Z0-9]*    { yylval.name = strdup(yytext); return TOK_IDENT; }
 ```
 
 ### 2. Parsing (parser.y)
@@ -149,6 +149,11 @@ cmake ..
 make
 ./tests/run_tests
 ```
+or simply
+```make test```
+
+and to run a failed test
+```ctest -R --output-on-failure [failedTestLabel]```
 
 ## Building the Project
 
