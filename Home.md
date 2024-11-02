@@ -152,7 +152,9 @@ make
 or simply ```make test``` in the build directory.
 
 To run a failed test
-```ctest -R --output-on-failure [failedTestLabel]``` in the build directory. CTest is a test runner that comes with CMake.
+```ctest -R --output-on-failure [failedTestLabel]``` in the build directory.
+
+[CTest](https://cmake.org/cmake/help/book/mastering-cmake/chapter/Testing%20With%20CMake%20and%20CTest.html) is a test runner that comes with CMake.
 
 ## Building the Project
 
