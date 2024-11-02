@@ -149,11 +149,10 @@ cmake ..
 make
 ./tests/run_tests
 ```
-or simply
-```make test```
+or simply ```make test``` in the build directory.
 
-and to run a failed test
-```ctest -R --output-on-failure [failedTestLabel]```
+To run a failed test
+```ctest -R --output-on-failure [failedTestLabel]``` in the build directory.
 
 ## Building the Project
 
